@@ -1,4 +1,4 @@
-If you would like to help with documentation, please [open an issue](https://github.com/bmlt-enabled/yap/issues) and we will add you username to have editorial rights.
+If you would like to help with documentation, please [open an issue](https://github.com/bmlt-enabled/yap/issues/new?assignees=&labels=access-request&template=wiki-editorial-access-request.md&title=Wiki+Editorial+Access+Request) and we will add you username to have editorial rights.
 
 Recommended to use PHP 7.1 or greater.  PHP 5.6 is going to be end of life on December 31, 2018 and cannot guarantee compatibility after that.
 
