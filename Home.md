@@ -1,3 +1,5 @@
+If you would like to help with documentation, please open an issue and we will add you username to have editorial rights.
+
 Recommended to use PHP 7.1 or greater.  PHP 5.6 is going to be end of life on December 31, 2018 and cannot guarantee compatibility after that.
 
 Yap 3.x requires MySQL 5.5 or greater and an Apache-based webserver with `mod_rewrite` enabled.
