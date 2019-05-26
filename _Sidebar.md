@@ -1,3 +1,4 @@
+[[Home]]
 * General
   - [[Setup]]
   - [[Voice Recognition Options]]
