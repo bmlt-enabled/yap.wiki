@@ -2,7 +2,7 @@
   - [[Setup]]
   - [[Voice Recognition Options]]
   - [[Configuration Precedence]]
-  - [[StateProvince Lookup]]
+  - [[State Province Lookup]]
   - [[Tollfree Bias]]
   - [[Location Lookup Bias]]
   - [[Postal Code Lengths]]
