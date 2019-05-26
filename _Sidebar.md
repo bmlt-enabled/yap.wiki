@@ -1,4 +1,4 @@
-* [[General]]
+* General
   - [[Setup]]
   - [[Voice Recognition Options]]
   - [[Configuration Precedence]]
@@ -9,7 +9,7 @@
   - [[Fallback]]
   - [[Voice Greeting]]
   - [[Blocklist]]
-* [[Meeting Search]]
-* [[Helpine Volunteer Routing]]
-* [[Miscellaneous]]
-* [[Call Flow]]
+* Meeting Search
+* Helpline Volunteer Routing
+* Miscellaneous
+* Call Flow
