@@ -12,4 +12,4 @@ This feature is configured in the administrative portal under each specific volu
 
 ## Language 
 
-**New Yap 3.0** You can tag volunteers to zero or more languages (English is the default).  Be sure to set the list of languages you want your callers to be prompted with [here](../../general/language-options/).
+**New Yap 3.0** You can tag volunteers to zero or more languages (English is the default).  Be sure to set the list of languages you want your callers to be prompted, see [[Language Options]] for more information.
