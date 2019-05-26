@@ -39,4 +39,4 @@ Voices can be configured for every language option.  For example for Spanish:
 es_US_voice = "Polly.Penelope";
 ```
 
-**New Yap 3.0** If you want to route calls to volunteers by language, see the section on Language in [Specialized Routing](../../helpline/specialized-routing/).
+**New Yap 3.0** If you want to route calls to volunteers by language, see the section on Language in [[Specialized Routing]].
