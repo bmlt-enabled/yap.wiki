@@ -10,6 +10,7 @@
   - [[Fallback]]
   - [[Voice Greeting]]
   - [[Blocklist]]
+  - [[Users]]
 * Meeting Search
   - [[Meeting Search Radius]]
   - [[Results Counts Maximums]]
