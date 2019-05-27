@@ -5,6 +5,6 @@ Right now you can create users through the database.  In the future you would be
 To create an admin user run the following MySQL script.  Be sure to set a strong password and fill it in the variable before running this on your MySQL instance.
 
 ```mysql
-@password = '';
-INSERT INTO users (name, password, permissions, is_admin) VALUES ('admin', SHA2(@password), 0, 1);
+SET @password = '';
+INSERT INTO users (name, username, password, permissions, is_admin) VALUES ('admin', 'admin', SHA2(@password, 256), 0, 1);
 ```
