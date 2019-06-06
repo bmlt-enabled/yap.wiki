@@ -1,1 +1,1 @@
-[History](https://github.com/bmlt-enabled/yap/wiki/_history)
+[History](https://github.com/bmlt-enabled/yap/wiki/_history) - [Release Notes](https://github.com/bmlt-enabled/yap/blob/master/RELEASENOTES.md)
