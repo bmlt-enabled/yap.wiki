@@ -1,4 +1,4 @@
-Follow the upgrade steps as you normally do above.  You will also need to follow item #8 under [[Setup]], to add the database configuration.
+Follow the [[Upgrading]] steps here first.  You will also need to follow item #8 under [[Setup]], to add the database configuration.
 
 You can check that everything is functioning by going to the upgrade advisor http://your-instance/upgrade-advisor.php
 
