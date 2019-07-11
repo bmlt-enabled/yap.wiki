@@ -4,7 +4,7 @@
   - [[Voice Recognition Options]]
   - [[Configuration Precedence]]
   - [[State Province Lookup]]
-  - [[Tollfree Bias]]
+  - [[Toll & Tollfree Bias]]
   - [[Location Lookup Bias]]
   - [[Postal Code Lengths]]
   - [[Fallback]]
