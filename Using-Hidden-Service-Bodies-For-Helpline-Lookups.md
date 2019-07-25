@@ -1,4 +1,4 @@
-It is possible to create a service body with an unpublished group in order create additional routing for service bodies that may not exist in a given root server.  
+It is possible to create a service body with an unpublished group in order to create additional routing for service bodies that may not exist in a given root server.  
 
 Once those service bodies have been populated and the unpublished meetings are added, you can make use of the helpline field to route calls.
 
