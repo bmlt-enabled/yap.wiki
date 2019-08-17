@@ -16,7 +16,7 @@ static $twilio_auth_token = "";
 
 3) Head over to your admin login page.  https://your-yap-instance/admin.
 4) Login with any credentials from your BMLT server.   
-5) Go to the Service Bodies tab and click "Configure".  From there you should see a check box to enable Volunteer Routing.  Check it off and save.
+5) Go to the Service Bodies tab and click "Call Handling".  From there you should see a drop-down menu labeled "Helpline Routing" open it, make sure "Volunteers" is selected and save.
 6) Go to Volunteers, and you should see that service body in the dropdown, and select it.
 7) Click Add Volunteer.  Fill out the Name field, and then click the "+" to expand out the rest of the details.  You should be able to start populating the number and shift information.  You will also have to click "Enable" in the bottom right.  Once you are done, click "Save Volunteers".
 8) You can also sort the sequence by dragging and dropping the volunteer cards.
