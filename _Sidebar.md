@@ -40,6 +40,7 @@
   - [[SMS Volunteer Routing]]
   - [[Voicemail]]
   - [[Specialized Routing]]
+  - [[Service Body Direct Dial]]
 * Miscellaneous
   - [[Logging/Debugging]]
   - [[Playback for the Just For Today Meditation]]
