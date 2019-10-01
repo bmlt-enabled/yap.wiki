@@ -1,6 +1,6 @@
-When configuring the TwiML app instead of pointing to `index.php` point to `input-method.php?Digits=2`.
+When configuring the TwiML app instead of pointing to `index.php` point to `input-method.php?Digits=2` in your webhook.
 
-If you still want the title to display also point to `input-method.php?Digits=2&PlayTitle=1`.
+If you still want the title to display point your webhook to `input-method.php?Digits=2&PlayTitle=1`.
 
 This could useful for wiring up to a Grasshopper extension.  Typically you set this as Department Extension and have your prompt instruct to press a series of keypresses.  
 
