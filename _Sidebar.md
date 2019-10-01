@@ -1,6 +1,7 @@
 [[Home]]
 * General
   - [[Setup]]
+  - [[Call Detail Records]] _v3.5.0_
   - [[Voice Recognition Options]]
   - [[Configuration Precedence]]
   - [[State Province Lookup]]
