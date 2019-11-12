@@ -29,6 +29,8 @@ Add a new setting called, specifying the language codes for each language you wa
 static $language_selections = "en-US,pig-latin";
 ```
 
+If you want to route calls to volunteers by language, see the section on Language in [[Specialized Routing]].
+
 This example will make option 1, English and option 2, pig latin.
 
 ### Mixing languages and voices
@@ -38,5 +40,3 @@ Voices can be configured for every language option.  For example for Spanish:
 ```php
 es_US_voice = "Polly.Penelope";
 ```
-
-**New Yap 3.0** If you want to route calls to volunteers by language, see the section on Language in [[Specialized Routing]].
