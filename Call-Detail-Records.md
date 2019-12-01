@@ -2,4 +2,4 @@
 
 _Note: these are instructions for a beta feature that might change rapidly._
 
-Point all your phone numbers `Call Status Callback` Webhook in Twilio to at your instance to `status.php`.
+Point all your phone numbers `Call Status Callback` Webhook in Twilio to your instance to `status.php`.
