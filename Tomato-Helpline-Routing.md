@@ -1,7 +1,8 @@
-In some cases you might want make use of aggregated helpline information.  This might be a bit nuanced, but it exists.  
+In some cases you might want make use of aggregated helpline information.  In order use the setting:
 
-One thing to note about this setting, is that Tomato is not able to get service body call handling, so it will be limited to helpline field routing only.
+`static tomato_helpline_routing = true`
 
-You can use this in your config.php, however keep in mind that this would break your admin portal.  Typically this would be used with a webhook as such.
+When a call comes in first a lookup will occur in Tomato to determine which root server can handle that request.  If the root server matches first `helpline_bmlt_root_server` if used, and then `bmlt_root_server`, it will use that for the subsequent routing requests.  Otherwise it will use the helpline routing field for the remote root servers in the tomato response.
 
-`override_tomato_helpline_routing=true`
+
+
