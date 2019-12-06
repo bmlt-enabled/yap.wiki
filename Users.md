@@ -20,3 +20,5 @@ SET @password = '';
 SET @service_bodies = '';
 INSERT INTO users (name, username, password, permissions, service_bodies, is_admin) VALUES (@realname, @username, SHA2(@password, 256), 0, @service_bodies, 0);
 ```
+
+If you would like to disable all BMLT authentication and only use local users you can set your config.php so that `static $bmlt_auth = false;`  Keep in mind that this can only be done after you upgrade from v2 to v3 first.  After the upgrade is successful you are clear to use this setting.
