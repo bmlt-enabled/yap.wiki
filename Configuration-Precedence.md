@@ -12,5 +12,5 @@ It's possible to override most of the settings in several different ways.  There
 
 You can completely override any `config.php` file setting as well with additional precedence.
 
-1) Create a new file called `config_something.php`.  Add whichever settings you want to override.  You do not need every setting, only those you want to override.
+1) Create a new file called `config.something.php`.  Add whichever settings you want to override.  You do not need every setting, only those you want to override.
 2) Use the last part after the underscore in your webhook as, for example: https://your-yap-server/index.php?override_config=something.
