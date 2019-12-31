@@ -20,6 +20,7 @@
   - [[Ignoring Certain Formats]]
   - [[Post Call Options]]
   - [[SMS Gateway]]
+  - [[SMS Options]]
   - [[SMS Summary Page]]
   - [[Adding Map Links]]
   - [[Adding Location Text]]
