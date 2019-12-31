@@ -24,7 +24,7 @@ This feature enables you to include the name of the meeting location in search r
 static $include_location_text = true;
 ```
 
-# Adding distance details.
+# Adding Distance Details
 
 This feature allow you to include the distance from the search criteria in an SMS response.  You can specify either `mi` or `km`.
 
