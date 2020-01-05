@@ -4,3 +4,4 @@ You can use either HTTP GET or POST.
 
 For an example see the screenshot below:
 
+![](images/status_callback_example.png)
