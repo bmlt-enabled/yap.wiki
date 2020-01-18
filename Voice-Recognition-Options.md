@@ -14,7 +14,7 @@ Each hint may not be more than 100 characters (including spaces).  You can use u
 static $gather_hints = "";
 ```
 
-**New Yap 3.x** Voice recognition for input gathering is turned on by default, to turn it off you can do the following.
+Voice recognition for input gathering is turned on by default, to turn it off you can do the following.  When you make this change, the prompts will say "press or say" and now respond to saying the digit response as well as pressing the digit on a phone.
 
 ```php
 static $speech_gathering = false;
