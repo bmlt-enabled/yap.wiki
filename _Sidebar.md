@@ -11,6 +11,7 @@
   - [[Fallback]]
   - [[Voice Greeting]]
   - [[Language Options]]
+  - [[Custom Extensions]]
   - [[Blocklist]]
   - [[Users]]
 * Meeting Search
