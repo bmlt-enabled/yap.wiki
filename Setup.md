@@ -17,4 +17,4 @@ Here is an [instructional video](https://www.dropbox.com/s/e59dzal4rkkcl2r/twili
   
 5. Make a call to your number and try it out.  If there is a problem the debugger in the Twilio console will let you know why.  Most likely you did not setup your config.php file correctly.
 
-6. There are many ways to customize the config.php and also to set overrides using (see [Configuration Precedence]).  
+6. There are many ways to customize the config.php and also to set overrides.  See the rest of this documentation and the page on [[Configuration Precedence]]
