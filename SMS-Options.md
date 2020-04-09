@@ -1,6 +1,6 @@
 # SMS Summary Page
 
-You can configure the SMS results as a summary page link.
+You can configure the SMS results as a summary page link using croutonjs.
 
 Set your configuration to have 
 
@@ -30,4 +30,10 @@ This feature allow you to include the distance from the search criteria in an SM
 
 ```php
 static $include_distance_details = 'mi';
+```
+
+# Combining to a single SMS versus individual ones.
+
+```php
+static $sms_combine = true;
 ```
