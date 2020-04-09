@@ -51,5 +51,4 @@
   - [[Upgrading from Yap 2.x to Yap 3.x]]
   - [[Contribute]]
   - [[Connectors]]
-* [[Call Flow]]
 * [[Offline Wiki Editing]]
