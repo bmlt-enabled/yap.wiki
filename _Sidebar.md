@@ -43,6 +43,7 @@
   - [[Specialized Routing]]
   - [[Service Body Direct Dial]]
   - [[Volunteer Auto Answer]]
+  - [[Temporary Closures]]
   - [[Virtual Meetings]]
 * Miscellaneous
   - [[Logging/Debugging]]
