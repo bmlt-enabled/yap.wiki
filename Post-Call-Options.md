@@ -16,3 +16,11 @@ You can provide an option to allow someone to search again.  Just set:
 ```php
 static $infinite_searching = true;
 ``` 
+
+## Suppress Voice Results
+
+In order to prevent voice results from being returned for meeting searches set the following setting:
+
+```php
+static $suppress_voice_results = true;
+```
