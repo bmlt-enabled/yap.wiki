@@ -1,0 +1,1 @@
+If a meeting is marked with the `TC` format then it will be excluded from results.  If it marked as a [[Virtual Meeting]] as well then it will be returned by with no physical address details.
