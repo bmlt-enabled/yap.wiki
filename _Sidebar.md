@@ -26,6 +26,8 @@
   - [[Sorting Results]]
   - [[Disabling Postal Code Gathering]]
   - [[Mobile Check]]
+  - [[Temporary Closures]]
+  - [[Virtual Meetings]]
 * Helpline Volunteer Routing
   - [[Helpline Search Radius]]
   - [[Helpline Call Routing]]
@@ -43,8 +45,6 @@
   - [[Specialized Routing]]
   - [[Service Body Direct Dial]]
   - [[Volunteer Auto Answer]]
-  - [[Temporary Closures]]
-  - [[Virtual Meetings]]
 * Miscellaneous
   - [[Logging/Debugging]]
   - [[Playback for the Just For Today Meditation]]
