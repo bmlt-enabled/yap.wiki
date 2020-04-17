@@ -1,6 +1,6 @@
 # SMS Summary Page
 
-You can configure the SMS results as a summary page link using croutonjs.
+You can configure the SMS results as a summary page link using [croutonjs](https://github.com/bmlt-enabled/crouton/tree/master/croutonjs).
 
 Set your configuration to have 
 
