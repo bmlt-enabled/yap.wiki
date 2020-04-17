@@ -26,6 +26,7 @@
   - [[Sorting Results]]
   - [[Disabling Postal Code Gathering]]
   - [[Mobile Check]]
+  - [[Including Unpublished]]
   - [[Temporary Closures]]
   - [[Virtual Meetings]]
 * Helpline Volunteer Routing
