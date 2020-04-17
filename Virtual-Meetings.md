@@ -1,0 +1,1 @@
+If a meeting is marked as `VM` with a format then you should be able to automatically have the `virtual_meeting_link` and `phone_meeting_number` returned in the SMS and phone responses.
