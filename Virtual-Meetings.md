@@ -2,4 +2,8 @@ If a meeting is marked as `VM` with a format then you should be able to automati
 
 If you want the links (for some reason), to be said in voice responses, you can enable this with `say_links` set to `true`.
 
-If you want the text from the format description to be returned add `VM` to `include_format_details`.  Example: `static $include_format_details = ['TC', 'VM', 'HY'];`
+If you want the text from the format description to be returned add `VM` to `include_format_details`.  Example: 
+
+```php
+static $include_format_details = ['TC', 'VM', 'HY'];
+```
